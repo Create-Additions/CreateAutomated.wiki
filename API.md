@@ -36,3 +36,10 @@ public class SvelteDrillHead extends Item implements IDrillHead {
 // MyBlocks
 public static ItemEntry<SvelteDrillHead> SVELTE_DRILL = registrate.item("svelte_drill", SvelteDrillHead::new).doStuff().register();
 ```
+# Custom extractables
+Most of the time you should probably just use the [[Extracting Recipe]] type, but if you want to customize exactly what happens in extraction, you can implement ``IExtractable``
+
+```java
+// This is an abstract (interface) method that is called every tick by ore extractors 
+void extractTick(OreExtractorTile oreExtractorTile);
+```
