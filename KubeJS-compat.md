@@ -18,3 +18,25 @@ onEvent('recipes', event => {
 	    .withCount(64))
 })
 ```
+
+## Custom drill heads
+
+### The item
+```js
+// kubejs/startup_scripts/script.js
+onEvent('item.registry.drillhead', event => {
+    // creates a drill item with 3 durability
+    event.create('test_item').displayName('Test Item').durability(3)
+})
+```
+
+### Drill partials
+This is the 3d model that will be rendered on the extractor, if not provided, it will render the default one
+```js
+// kubejs/client_scripts/script.js
+onEvent('partial.registry.drillhead', event => {
+    // the first argument is your item's id, and then your model's location. in this case it will have to be in 
+    // assets/kubejs/models/block/test_item
+    event.create("kubejs:test_item", "kubejs:block/test_item")
+})
+```
