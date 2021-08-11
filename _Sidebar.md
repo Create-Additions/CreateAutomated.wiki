@@ -5,7 +5,10 @@ CreateAutomated developer wiki
      * [Custom drill heads](https://github.com/Create-Additions/CreateAutomated/wiki/KubeJS-compat#custom-drill-heads)
           * [The drill item](https://github.com/Create-Additions/CreateAutomated/wiki/KubeJS-compat#the-item)
           * [The drill partials/model](https://github.com/Create-Additions/CreateAutomated/wiki/KubeJS-compat#drill-partials)
-* TODO: CraftTweaker
+* CraftTweaker compat
+     * [Extracting recipes](https://docs.blamejared.com/1.16/en/mods/CreateAutomated/ExtractingRecipes/)
+     * [Picking recipes](https://docs.blamejared.com/1.16/en/mods/CreateAutomated/PickingRecipes/)
+     * [Custom drill heads](https://docs.blamejared.com/1.16/en/mods/CreateAutomated/DrillHeads/)
 * [Mod API](https://github.com/Create-Additions/CreateAutomated/wiki/API)
      * [Adding drills](https://github.com/Create-Additions/CreateAutomated/wiki/API#custom-drill-heads)
           * [Drill partials](https://github.com/Create-Additions/CreateAutomated/wiki/API#drill-partials)
