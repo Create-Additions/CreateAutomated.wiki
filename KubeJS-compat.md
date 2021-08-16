@@ -13,7 +13,7 @@ onEvent('recipes', event => {
             .requiredProgressMinutes(128, 60) 
 
         // This creates a recipe for picking a stack of diamonds from a diamond block, with a 50% chance
-        // note: does not automatically add deploying recipes, please use KubeJS create to add an identical deploying recipe
+        // note: does not automatically add deploying recipes, pass in the event as the final argument to automatically create a picking recipe
 	event.recipes.createautomated.picking("minecraft:diamond_block", Item.of("minecraft:diamond")
 	    .withChance(0.5)
 	    .withCount(64))
